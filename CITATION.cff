@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite them as below."
+title: "Data and code for: What the reliability index does not see: exclusion rules and the hidden climate signal in Brazilian electricity distribution"
+type: dataset
+authors:
+  - family-names: "Fontana"
+    given-names: "Rodolfo Yuri de Almeida"
+    affiliation: "Universidade de São Paulo (USP), São Paulo, SP, Brazil"
+    orcid: "https://orcid.org/0009-0003-9501-2652"
+  - family-names: "Ceccato"
+    given-names: "Felipe Fabbri"
+    affiliation: "Universidade de São Paulo (USP), São Paulo, SP, Brazil"
+    orcid: "https://orcid.org/0009-0001-8053-5712"
+  - family-names: "Gimenes"
+    given-names: "André Luiz Veiga"
+    affiliation: "Universidade de São Paulo (USP), São Paulo, SP, Brazil"
+    orcid: "https://orcid.org/0000-0001-7903-4139"
+  - family-names: "Frigo"
+    given-names: "Murilo Miceno"
+    affiliation: "Instituto Federal de Mato Grosso do Sul (IFMS), Três Lagoas, MS, Brazil"
+    orcid: "https://orcid.org/0000-0002-2499-7592"
+  - family-names: "Caneppele"
+    given-names: "Fernando de Lima"
+    affiliation: "Universidade de São Paulo (USP), Pirassununga, SP, Brazil"
+    orcid: "https://orcid.org/0000-0003-4498-8682"
+license: CC-BY-4.0
+keywords:
+  - electricity distribution
+  - reliability regulation
+  - major event exclusion
+  - extreme weather
+  - Brazil
